@@ -1,0 +1,13 @@
+git init
+git add .
+git commit -m "Descripción clara de lo que hiciste"
+
+git remote add origin https://github.com/tu_usuario/NuevoProyecto.git
+
+git push
+git branch -M main
+git push -u origin main
+
+git add .
+git commit -m "Mensaje de lo que hiciste"
+git push
